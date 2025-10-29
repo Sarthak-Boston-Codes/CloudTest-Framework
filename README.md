@@ -366,8 +366,7 @@ April 2025 - October 2025
 ## Contact
 
 For questions or support:
-- GitHub Issues: [Project Issues](https://github.com/yourusername/CloudTest-Framework/issues)
-- Email: your.email@example.com
+- Email: sargar.s@northeastern.edu
 
 ## Related Documentation
 
