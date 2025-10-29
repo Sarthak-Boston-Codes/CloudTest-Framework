@@ -1,0 +1,8 @@
+{
+  "reporter": "mocha-allure-reporter",
+  "reporterOptions": {
+    "resultsDir": "./reports/allure-results"
+  },
+  "timeout": 90000,
+  "recursive": true
+}

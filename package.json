@@ -1,0 +1,44 @@
+{
+  "name": "cloudtest-framework",
+  "version": "1.0.0",
+  "description": "CloudTest Framework - Distributed Testing Infrastructure with AWS, Selenium Grid, and MATLAB",
+  "main": "index.js",
+  "scripts": {
+  "test": "node scripts/runTests.js",
+  "test:selenium": "mocha tests/selenium-tests/**/*.test.js --reporter mocha-allure-reporter --reporter-options resultsDir=reports/allure-results",
+  "test:matlab": "mocha tests/matlab-tests/**/*.test.js --reporter mocha-allure-reporter --reporter-options resultsDir=reports/allure-results",
+  "test:parallel": "mocha tests/selenium-tests/parallel.test.js --reporter mocha-allure-reporter --reporter-options resultsDir=reports/allure-results",
+  "test:login": "mocha tests/selenium-tests/login.test.js --reporter mocha-allure-reporter --reporter-options targetDir=./reports/allure-results",  "report:serve": "allure serve reports/allure-results",
+  "grid:start": "cd docker && docker-compose up -d",
+  "grid:stop": "cd docker && docker-compose down",
+  "grid:status": "docker ps",
+  "clean": "node -e \"const fs=require('fs'); ['reports/allure-results','reports/allure-report','reports/screenshots','logs'].forEach(dir=>fs.existsSync(dir)&&fs.rmSync(dir,{recursive:true,force:true})); console.log('Cleaned all reports and logs');\""
+},
+  "keywords": [
+    "testing",
+    "selenium",
+    "automation",
+    "aws",
+    "docker",
+    "matlab",
+    "distributed-testing"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "allure-commandline": "^2.25.0",
+    "allure-mocha": "^2.10.0",
+    "aws-sdk": "^2.1691.0",
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1",
+    "selenium-webdriver": "^4.15.0",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "chai": "^4.3.10",
+    "chromedriver": "^119.0.1",
+    "geckodriver": "^4.3.0",
+    "mocha": "^10.2.0",
+    "mocha-allure-reporter": "^1.4.0"
+  }
+}

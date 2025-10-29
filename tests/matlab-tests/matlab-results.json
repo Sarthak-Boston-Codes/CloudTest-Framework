@@ -1,0 +1,68 @@
+{
+  "timestamp": "2025-10-29T17:06:06.328Z",
+  "tolerance": 0.0001,
+  "totalVectors": 500,
+  "tests": [
+    {
+      "testName": "Matrix Multiplication",
+      "algorithm": "matrix_multiplication",
+      "totalVectors": 500,
+      "passedVectors": 499,
+      "failedVectors": 1,
+      "accuracy": "99.8000",
+      "tolerance": 0.0001,
+      "status": "FAILED",
+      "executionTime": "1.17s"
+    },
+    {
+      "testName": "Fft Computation",
+      "algorithm": "fft_computation",
+      "totalVectors": 500,
+      "passedVectors": 499,
+      "failedVectors": 1,
+      "accuracy": "99.8000",
+      "tolerance": 0.0001,
+      "status": "FAILED",
+      "executionTime": "2.38s"
+    },
+    {
+      "testName": "Linear Regression",
+      "algorithm": "linear_regression",
+      "totalVectors": 500,
+      "passedVectors": 499,
+      "failedVectors": 1,
+      "accuracy": "99.8000",
+      "tolerance": 0.0001,
+      "status": "FAILED",
+      "executionTime": "2.20s"
+    },
+    {
+      "testName": "Numerical Integration",
+      "algorithm": "numerical_integration",
+      "totalVectors": 500,
+      "passedVectors": 499,
+      "failedVectors": 1,
+      "accuracy": "99.8000",
+      "tolerance": 0.0001,
+      "status": "FAILED",
+      "executionTime": "2.92s"
+    },
+    {
+      "testName": "Differential Equations",
+      "algorithm": "differential_equations",
+      "totalVectors": 500,
+      "passedVectors": 499,
+      "failedVectors": 1,
+      "accuracy": "99.8000",
+      "tolerance": 0.0001,
+      "status": "FAILED",
+      "executionTime": "2.73s"
+    }
+  ],
+  "summary": {
+    "totalTests": 5,
+    "passed": 0,
+    "failed": 5,
+    "overallAccuracy": "99.8000"
+  }
+}
